@@ -20,7 +20,7 @@ Robots can be autonomous or semi-autonomous and range from humanoids such as hon
 
 
 ## EXISTING SOLUTIONS TO THE ROBOT 
-under the fossil and fossilized footprints of a 300 million year old animal, scientists from epfl and humboldt-universtat zu berlin have identified the most likely galts of extinct animals and designed a robot that can recreate an extract animal's walk.this study can help researchers better understand how vertebrate locomotion evolved over time
+Using the fossil and fossilized footprints of a 300 million year old animal, scientists from epfl and humboldt-universtat zu berlin have identified the most likely galts of extinct animals and designed a robot that can recreate an extract animal's walk.this study can help researchers better understand how vertebrate locomotion evolved over time
 
 
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/existing%20soln.jpg)
@@ -31,17 +31,25 @@ under the fossil and fossilized footprints of a 300 million year old animal, sci
 
 ## DIY PROJECTS PHOTOS AND INFORMATION
 
-   cockroach robots: their running speeds inspire design # biomimicry
+ Cockroach robots: their running speeds inspire design # biomimicry
        cockroaches, it turns out scurry along using multiple gaits and scientists have analysed how they move from one gait to another in the hopes of inspiring new design for locomotive robots.
 Reseach published in the journal Frontiers of zoology examined the way thar cockroaches reach their peak speeds using what is called a metachronal wave gait, which is a run that starts with their back legs and then moves in a wave to their front legs.
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/cock.jpg)
 
+    ARDUINO HEXAPOD -- Ant Robot 3D Model
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/atgi.jpg)
+
+   The hexapod has 6 legs and each of them consists of 3 joints or 3 servos. That means total of 18 servos and we used 
+   MG996R servos. On the back side we have the tail which is driven by another MG996R servo. The head of this ant robot has two degrees of freedom,or it can roll and tilt, and again its driven by two more servos. so we need total ofd 21 servos for this, additionally one smaller SG90 micro servo for the mandiles. 
 
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/atgi2.jpg)
 
+   Here we also have the eyes of the ant which are design to fit an HC-SR04 ultrasonic sensor. All of the parts are        
+   assembled between two plates and additionally we made an interesting curved cover for the top plate in order to 
+   hide all of the wiring the arduino.
 
-##  COMPONENTS AND SUB COMPONENTS 
+
+##  COMPONENTS AND SUB COMPONENTS ARDUINO KIT
   ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p1.jpg)
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p2.jpg)
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p3.jpg)
@@ -74,5 +82,9 @@ Reseach published in the journal Frontiers of zoology examined the way thar cock
 2. https://www.altpress.com/news/shimon-robot-music-band/
 3. https://www.instructtables.com/id/guitarbot/
 4. https://guyoffman.com/shimon-robotic-musican/
-6. https://www.amazon.in/dp/B07MNLJ95P/ref=c
+5. https://www.amazon.in/dp/B07MNLJ95P/ref=c
+6. http://bit.ly/2CD1iZN
+7. http://bit.ly/2F952nJ
+8. http://youtu.be/LnQEkS0jBL8
+9. http://bit.ly/2D4iMQ5
 
