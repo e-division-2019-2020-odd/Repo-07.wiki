@@ -32,7 +32,8 @@ under the fossil and fossilized footprints of a 300 million year old animal, sci
 ## DIY PROJECTS PHOTOS AND INFORMATION
 
    cockroach robots: their running speeds inspire design # biomimicry
-       cockroaches, it turns out scurry along using multiple gaits and scientists have analysed how they move from one gait to another in the hopes of inspiring new design for incomotive robots
+       cockroaches, it turns out scurry along using multiple gaits and scientists have analysed how they move from one gait to another in the hopes of inspiring new design for locomotive robots.
+Reseach published in the journal Frontiers of zoology examined the way thar cockroaches reach their peak speeds using what is called a metachronal wave gait, which is a run that starts with their back legs and then moves in a wave to their front legs.
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/cock.jpg)
 
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/atgi.jpg)
