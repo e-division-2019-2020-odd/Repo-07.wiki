@@ -64,3 +64,14 @@ under the fossil and fossilized footprints of a 300 million year old animal, sci
 |3.| servo motor| 190|
 |4.| motor driver| 220|
 |5.| other components| 400|
+
+
+
+## REFERENCES 
+
+1. https://www.instructables.com/id/robotic-piano-player/
+2. https://www.altpress.com/news/shimon-robot-music-band/
+3. https://www.instructtables.com/id/guitarbot/
+4. https://guyoffman.com/shimon-robotic-musican/
+6. https://www.amazon.in/dp/B07MNLJ95P/ref=c
+
