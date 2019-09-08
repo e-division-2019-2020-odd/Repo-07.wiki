@@ -37,7 +37,20 @@
  | Based on the age factor of children the device| Should be attractive and with proper safety measures.|
  | Based on the device usage| It should have proper battery backup and maintainence free.|
 
- **1.2 PRIORITIZE THE IDENTIFIED OBJECTIVES **
+  **1.1 LIST OF DESIGN OBJECTIVES**
+
+  1. Device must be made safe (use of proper materials.
+
+  2. Device should be in the budget.
+
+  3. Device should be of certain age group.
+
+  4. Device should have certain specifications
+
+  5. Device should be user friendly.
+ 
+
+** 1.2 PRIORITIZE THE IDENTIFIED OBJECTIVES **
 
   **PAIR-WISE COMPARISON CHART**
     
@@ -60,6 +73,42 @@
  4 Specification
 
  5 User Friendly 
+
+  Based on the information gathered  through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
+
+  **PROBLEM DEFINITION VERSION 1.1**
+
+   Design a walking bots that will show the different diversity in walking and arrangement of bones which could be       identified by an age group of children between 9 to 10 years. The device should be attractive and should be able to give additional information about the particular animal with its physical and biological features.
+
+ **1.3 IDENTIFYING CONSTRAINTS**
+
+  1. Cost of the device should not exceed 3000/- 
+
+  2. Device should be light weighted.
+
+  3. Device should be as small as possible.
+
+  4. Device should be completed by 2 weeks.
+
+   **PROBLEM DEFINITION VERSION 1.2**
+
+    Design a walking bots  that shows diversity in walking and should be under Rs 3000. It should be light weighted around 1kg for children to carry easily and should be as small as possible due to space constraints.The device should be completed by 2 weeks. It should be attractive and should give additional information about physical and biological features. 
+
+  **1.3 ESTABLISHING FUNCTIONS.**
+
+  1. Device should have proper battery backup.
+
+  2. Device should be maintenence free.
+
+  3. Device should be interactive.
+
+   **PROBLEM DEFINITION VERSION 1.3**
+
+   Design a walking bots that shows movement of different animals/insects and should be under 3000/-. It should have a proper battery backup and should be maintenence free. It should be light weighted around 1kg and as small as possible. It should also be able to mention the important spelling while describing about the particulars and should also give additional information about physical and biological features and also the leg mechanism. It should be completed by 2 weeks. 
+
+ 
+
+
 
 
  
