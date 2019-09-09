@@ -3,7 +3,7 @@
 ### NEED STATEMENT: WALKING BOT -A school is interested to showcase in its bio lab about how different animals, and insect walk.They desire that there must be at least 6-8 different walking bots so that the children can learn about diversity in the way the bones are arranged for walking additionally,the children must also be able to interact with the bots and control their movements.Due to space constraints in the lab,the bots must be as small as possible
 
 
-## INTRODUCTION
+## what is robot?
  A robot is a machine especially one programmable by a computer capable of carrying out a complex series of actions automatically. Robots can be guided by an external control device or the control maybe embedded within.Robots maybe constructed on the lines of human form , but most robots are machines designed to perform a task with no regard to their aesthetics.
 
 ![](https://raw.githubusercontent.com/shriram1731/shriram/master/70e17a9b-3a72-49f8-936d-e529776cf940.jpg)
@@ -11,7 +11,7 @@
 
 Robots can be autonomous or semi-autonomous and range from humanoids such as honda's advanced step in innovative mobility and TOSY'S ping pong playing robot(topio) to industrial robots, medical operating robots , patient assist robots,dog therapy robots, collectively programmed swarm robots,uav drones such as robotics and the autonomous cars as some of the main drivers.
 
-## ABOUT THE PROJECT
+## about the project
 going by the name walking bot is the specified bot of automated robot precisely an animal as the need statement given is the requirement of the client . project is precisely related to the puppy (bot) which has ability to walk and indeed falls into the requirement of client that movements can be controlled by an individual . 
 
 ## EXISTING SOLUTIONS TO THE ROBOT 
@@ -24,7 +24,7 @@ Using the fossil and fossilized footprints of a 300 million year old animal, sci
 
 
 
-## DIY PROJECTS PHOTOS AND INFORMATION
+## DIY PROJECT PHOTOS AND INFORMATION
 
  Cockroach robots: their running speeds inspire design # biomimicry
        cockroaches, it turns out scurry along using multiple gaits and scientists have analysed how they move from one gait to another in the hopes of inspiring new design for locomotive robots.
@@ -41,14 +41,9 @@ Reseach published in the journal Frontiers of zoology examined the way thar cock
 
    Here we also have the eyes of the ant which are design to fit an HC-SR04 ultrasonic sensor. All of the parts are        
    assembled between two plates and additionally we made an interesting curved cover for the top plate in order to 
-   hide all of the wiring the arduino.
+   hide all of the wiring the arduino
 
-
-##  COMPONENTS AND SUB COMPONENTS ARDUINO KIT
-  ![](https://raw.githubusercontent.com/shriram1731/shriram/master/p1.jpg)
-![](https://raw.githubusercontent.com/shriram1731/shriram/master/p2.jpg)
-![](https://raw.githubusercontent.com/shriram1731/shriram/master/p3.jpg)
-## INFORMATION COLLECTED 
+## INFORMATION COLLECTED of some parts
 | sl.no| components or parts used| mechanism or principle identified| links|
 | ----| ----| ----| ----|     
 | 1.| The Arduino Board| The Arduino Board will be the brain of the robot, as it will running the soft that will control all the other parts| #blog.miguelgrinberg.com|
