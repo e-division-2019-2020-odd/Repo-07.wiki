@@ -3,9 +3,9 @@
 
  DESIGNERS: Team 07 
 
- CLIENTS: Jyothi Madam
+ CLIENTS: Jyothi Gadad
  
- USERS: Jyothi Madam
+ USERS: Jyothi Gadad
 
 
  | SL.No| QUESTIONS| ANSWERS| QUESTIONS/CONSTRAINTS/FUNCTIONS|
