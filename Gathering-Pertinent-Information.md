@@ -41,18 +41,26 @@ Reseach published in the journal Frontiers of zoology examined the way thar cock
 
    Here we also have the eyes of the ant which are design to fit an HC-SR04 ultrasonic sensor. All of the parts are        
    assembled between two plates and additionally we made an interesting curved cover for the top plate in order to 
-   hide all of the wiring the arduino
+   hide all of the wiring the arduino.
+  
+![](https://howtomechatronics.com/wp-content/uploads/2018/12/Assembling-the-hexapod-legs-with-MG996R-servos-768x432.jpg)
+
+
+ Once we have all of the parts printed we can move on with assembling the hexapod. I started with assembling the legs. For securing the servos to the printed parts I used M3 bolts and nuts, as well as spring washers. The length of the bolts needs to be at least 12 mm and in my case I used 16mm long bolts.We need around 200 bolts for the whole assembly. For connecting the links to each other we use the round horns which come along with servo package as accessories. However, we need to drill 3mm holes on each of them so that the bolts can pass through, or we can use metal round horns which have M3 threads and can be bought separately.
+When securing the links to the servos we need to make sure that we always connect them at the same position and they have the full range of motion.
+
+We should notice here that the servos have a small triangular support on the top side which needs to be removed. I used a simple utility knife to do that, so in that way the servos can be placed flash with the printed parts. Before inserting the third servo in place, we first need to insert an M4 bolt which will be used for connecting the leg with the base plate
 
 ## INFORMATION COLLECTED 
 | sl.no| components or parts used| mechanism or principle identified| links|
 | ----| ----| ----| ----|     
 | 1.| The Arduino Board| The Arduino Board will be the brain of the robot, as it will running the soft that will control all the other parts| #blog.miguelgrinberg.com|
-|2.| magician chassis| it includes two motors and a battery box that plugs directly into the arduino board|"|
-|3.| the distance sensor| it is used in sending an ultrasonic signal forward and then wait to receive a bounced signal|"|
-|4.| USB cable| the USB connection is used to upload software and also can be used as a power source when testing|"|
-|5.| the prototyping cable| this is helphul to to easily connect all components together|"|
-|6.| the motor driver| it is IC chip used to control motors|"|
-|7.| the bluetooth slave| it is used as interface to control robot and master device|"|
+|2.| magician chassis| it includes two motors and a battery box that plugs directly into the arduino board|
+|3.| the distance sensor| it is used in sending an ultrasonic signal forward and then wait to receive a bounced signal|
+|4.| USB cable| the USB connection is used to upload software and also can be used as a power source when testing|
+|5.| the prototyping cable| this is helphul to to easily connect all components together|
+|6.| the motor driver| it is IC chip used to control motors|
+|7.| the bluetooth slave| it is used as interface to control robot and master device|
  
 
 ## COST ESTIMATION
