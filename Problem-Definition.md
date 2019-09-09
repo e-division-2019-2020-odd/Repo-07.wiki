@@ -10,7 +10,7 @@
 
  | SL.No| QUESTIONS| ANSWERS| QUESTIONS/CONSTRAINTS/FUNCTIONS|
  | ----| ----| ----| ----|  
- |1.| What is the requirement of the walking robot??| For children to learn the diversity in the walking and the arrang ment of bones.| OBJECTIVE|
+ |1.| What is the requirement of the walking robot??| For children to learn the diversity in the walking and the arrangment of bones.| OBJECTIVE|
  |2.| What age group of children are going to use the device??| Children above 12 years of age.| OBJECTIVE|
  |3.| What does interactive mean??| It refers to the questioning and answering the doubts through audio.| FUNCTION|
  |4.| What is the budget of the device??| The cost should not exceed 3000/-| CONSTRAINT|	 
