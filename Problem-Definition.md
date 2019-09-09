@@ -93,7 +93,8 @@
 
     Design a walking bots  that shows diversity in walking and should be under Rs 3000. It should be light weighted
     around 1kg for children to carry easily and should be as small as possible due to space constraints.The device 
-    be completed by 2 weeks. It should be attractive and should give additional information about physical and biological features. 
+    be completed by 2 weeks. It should be attractive and should give additional information about physical and 
+    biological features. 
 
   **1.3 ESTABLISHING FUNCTIONS.**
 
