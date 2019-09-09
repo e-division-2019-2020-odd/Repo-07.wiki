@@ -1,6 +1,8 @@
 # GATHERING PERTINENT INFORMATION
-  ### NEED STATEMENT: WALKING BOT - A school is interested to showcase in its bio lab about how different animals, and insect walk.They desire that there must be at least 6-8 different walking bots so that the children can learn about diversity in the way the bones are arranged for walking additionally,the children must also be able to interact with the bots and control their movements.Due to space constraints in the lab,the bots must be as small as possible
-
+  ### designers: team 07
+  ### client: Jyoti madam
+   
+ ### NEED STATEMENT: WALKING BOT -A school is interested to showcase in its bio lab about how different animals, and insect walk.They desire that there must be at least 6-8 different walking bots so that the children can learn about diversity in the way the bones are arranged for walking additionally,the children must also be able to interact with the bots and control their movements.Due to space constraints in the lab,the bots must be as small as possible
 
 
 ## what is robot?
@@ -12,12 +14,7 @@
 Robots can be autonomous or semi-autonomous and range from humanoids such as honda's advanced step in innovative mobility and TOSY'S ping pong playing robot(topio) to industrial robots, medical operating robots , patient assist robots,dog therapy robots, collectively programmed swarm robots,uav drones such as robotics and the autonomous cars as some of the main drivers.
 
 ## about the project
-
-
-
-
-
-
+going by the name walking bot is the specified bot of automated robot precisely an animal as the need statement given is the requirement of the client . project is precisely related to the puppy (bot) which has ability to walk and indeed falls into the requirement of client that movements can be controlled by an individual . 
 
 ## EXISTING SOLUTIONS TO THE ROBOT 
 Using the fossil and fossilized footprints of a 300 million year old animal, scientists from epfl and humboldt-universtat zu berlin have identified the most likely galts of extinct animals and designed a robot that can recreate an extract animal's walk.this study can help researchers better understand how vertebrate locomotion evolved over time
