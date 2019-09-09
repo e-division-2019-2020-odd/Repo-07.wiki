@@ -43,7 +43,7 @@ Reseach published in the journal Frontiers of zoology examined the way thar cock
    assembled between two plates and additionally we made an interesting curved cover for the top plate in order to 
    hide all of the wiring the arduino
 
-## INFORMATION COLLECTED of some parts
+## INFORMATION COLLECTED 
 | sl.no| components or parts used| mechanism or principle identified| links|
 | ----| ----| ----| ----|     
 | 1.| The Arduino Board| The Arduino Board will be the brain of the robot, as it will running the soft that will control all the other parts| #blog.miguelgrinberg.com|
