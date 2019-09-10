@@ -10,21 +10,18 @@
 
  | SL.No| QUESTIONS| ANSWERS| QUESTIONS/CONSTRAINTS/FUNCTIONS|
  | ----| ----| ----| ----|  
- |1.| What is the requirement of the walking robot??| For children to learn the diversity in the walking and the arrangment of bones.| OBJECTIVE|
- |2.| What age group of children are going to use the device??| Children above 12 years of age.| OBJECTIVE|
- |3.| What does interactive mean??| It refers to the questioning and answering the doubts through audio.| FUNCTION|
- |4.| What is the budget of the device??| The cost should not exceed 3000/-| CONSTRAINT|	 
- |5.| How many different robots do u want??| Around 5 to 6 diversity of animals/insects.| OBJECTIVE|
- |6.| Which animals or insects do you want??| Smaller animals like dogs ,cats ,snail , snakes etc.| CONSTRAINT|
- |7.| What is the deadline to complete the work ??| Around 2 weeks may be.| CONSTRAINT|
- |8.| Do you have something to say about its weight ??| A lightweight would be best somewhere around 1 kg.| CONSTRAINT|
- |9.| What kind of maintenance are you expecting??| It should surely be maintenance free.| FUNCTION|
- |10.| What other features or specification are to be notified??| As it should be used by children the robot should be walking to explain the leg mechanism of the particular animal.| OBJECTIVE|
- |11.| What should the size of the device be??| As there is space constraints make sure that the device is as small as possible.| CONSTRAINT|
- |12.| Do you want your device to be battery oriented or rechargeable??| It should be battery oriented and good battery backup.| FUNCTION|
- |13.| What should the appearance of the device be??| It should be attractive to grab children’s attention.| OBJECTIVE|
- |14.| What do you expect us in case of crisis of the device| We expect you to immediately come and check the device| OBJECTIVE|
- |15.| What kind of materials are to be used?? | Materials should be pollution free and eco friendly| OBJECTIVE|
+ |1.| What is the requirement of the walking robot?| it is needed for the school exhibition for the practical learning of the children.| OBJECTIVE|
+ |2.| What age group of children are going to use the device?| Children between the age group of 12-16.| OBJECTIVE| 
+ |3.| What is the budget of the device?| The cost should not exceed 3000/-| CONSTRAINT|	 
+ |4.| What is the deadline to complete the work ?| 2 months.| CONSTRAINT|
+ |5.| Do you have something to say about its weight ?| A lightweight would be best somewhere around 1 kg.| CONSTRAINT|
+ |6.| what format of command you need for movement of device?| on the press of button it should move so that it is controlled and helpful for us to explain students| function|
+ |7.| What other features or specification are to be notified?| As it should be used by children the robot should be walking to explain the leg mechanism of the particular animal.| OBJECTIVE|
+ |8.| What should the size of the device be??| As there is space constraints make sure that the device is as small as possible.| CONSTRAINT|
+ |9.| Do you want your device to be battery oriented or rechargeable??| It should be battery oriented and good battery backup as we may face issues of power supply in school area.| FUNCTION|
+ |10.| What level of appearance quality do you expect?| It should be attractive enough to grab children’s attention.| OBJECTIVE|
+ |11.| What do you expect us in case of crisis of the device| We expect you to immediately give us your post delivery service at least for an year| OBJECTIVE|
+ |12.| Do you have any materials restricted in premises precisely?| Materials which harm our environment should be avoided| OBJECTIVE|
  
 
 **Following was the information obtained through basic research and customer interaction** 
