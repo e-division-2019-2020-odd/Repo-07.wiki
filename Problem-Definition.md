@@ -10,12 +10,12 @@
 
  | SL.No| QUESTIONS| ANSWERS| QUESTIONS/CONSTRAINTS/FUNCTIONS|
  | ----| ----| ----| ----|  
- |1.| What is the requirement of the walking robot?| it is needed for the school exhibition for the practical learning of the children.| OBJECTIVE|
+ |1.| What is the requirement of the walking robot?| It is needed for the school exhibition for the practical learning of the children.| OBJECTIVE|
  |2.| What age group of children are going to use the device?| Children between the age group of 12-16.| OBJECTIVE| 
  |3.| What is the budget of the device?| The cost should not exceed 3000/-| CONSTRAINT|	 
  |4.| What is the deadline to complete the work ?| 2 months.| CONSTRAINT|
  |5.| Do you have something to say about its weight ?| A lightweight would be best somewhere around 1 kg.| CONSTRAINT|
- |6.| what format of command you need for movement of device?| on the press of button it should move so that it is controlled and helpful for us to explain students| function|
+ |6.| What format of command you need for movement of device?| On the press of button it should move so that it is controlled and helpful for us to explain students| FUNCTION|
  |7.| What other features or specification are to be notified?| As it should be used by children the robot should be walking to explain the leg mechanism of the particular animal.| OBJECTIVE|
  |8.| What should the size of the device be??| As there is space constraints make sure that the device is as small as possible.| CONSTRAINT|
  |9.| Do you want your device to be battery oriented or rechargeable??| It should be battery oriented and good battery backup as we may face issues of power supply in school area.| FUNCTION|
@@ -33,7 +33,7 @@
  |Specifications of the device| It should be interactive and additional information about the animals should be provided.|
  | Based on the budget plan| The cost of the device should lie between 2000/- to 3000/-|
  | Based on the age factor of children the device| Should be attractive and with proper safety measures.|
- | Based on the device usage| It should have proper battery backup and maintainence free.|
+ | Based on the device usage| It should have proper battery backup and maintenance free.|
 
   **1.1 LIST OF DESIGN OBJECTIVES**
 
@@ -84,26 +84,26 @@
 
   3. Device should be as small as possible.
 
-  4. Device should be completed by 2 weeks.
+  4. Device should be completed by 2 months.
 
    **PROBLEM DEFINITION VERSION 1.2**
 
     Design a walking bots  that shows diversity in walking and should be under Rs 3000. It should be light weighted
     around 1kg for children to carry easily and should be as small as possible due to space constraints.The device be
-    completed by 2 weeks. It should be attractive and should give additional information about physical and
+    completed by 2 months. It should be attractive and should give additional information about physical and
     biological features. 
 
   **1.3 ESTABLISHING FUNCTIONS.**
 
   1. Device should have proper battery backup.
 
-  2. Device should be maintenence free.
+  2. Device should be maintenance free.
 
   3. Device should be interactive.
 
    **PROBLEM DEFINITION VERSION 1.3**
 
-   Design a walking bots that shows movement of different animals/insects and should be under 3000/-. It should have a proper battery backup and should be maintenence free. It should be light weighted around 1kg and as small as possible. It should bez describing about the particulars and should also give additional information about physical and biological features and also the leg mechanism. It should be completed by 2 weeks. 
+   Design a walking bots that shows movement of different animals/insects and should be under 3000/-. It should have a proper battery backup and should be maintenance free. It should be light weighted around 1kg and as small as possible. It should be describing about the particulars and should also give additional information about physical and biological features and also the leg mechanism. It should be completed by 2 months and the device should be controllable by the children on the press of a button. 
 
  
 
