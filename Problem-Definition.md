@@ -23,6 +23,8 @@
  |11.| What do you expect us in case of crisis of the device| We expect you to immediately give us your post delivery service at least for an year| OBJECTIVE|
  |12.| Do you have any materials restricted in premises precisely?| Materials which harm our environment should be avoided| OBJECTIVE|
  |13.| do u need any visuals to record and teach students| yes we would love to get students the modern way of teaching| FUNCTION|  
+
+
 **Following was the information obtained through basic research and customer interaction** 
 
 
