@@ -14,15 +14,15 @@
  |2.| What age group of children are going to use the device?| Children between the age group of 12-16.| OBJECTIVE| 
  |3.| What is the budget of the device?| The cost should not exceed 3000/-| CONSTRAINT|	 
  |4.| What is the deadline to complete the work ?| 2 months.| CONSTRAINT|
- |5.| Do you have something to say about its weight ?| A lightweight would be best somewhere around 1 kg.| CONSTRAINT|
+ |5.| Do you have something to say about its weight ?| it should not exceed 1 kg.| CONSTRAINT|
  |6.| What format of command you need for movement of device?| On the press of button it should move so that it is controlled and helpful for us to explain students| FUNCTION|
  |7.| What other features or specification are to be notified?| As it should be used by children the robot should be walking to explain the leg mechanism of the particular animal.| OBJECTIVE|
  |8.| What should the size of the device be??| As there is space constraints make sure that the device is as small as possible.| CONSTRAINT|
- |9.| Do you want your device to be battery oriented or rechargeable??| It should be battery oriented and good battery backup as we may face issues of power supply in school area.| FUNCTION|
+ |9.| Do you want your device to be battery oriented or rechargeable??| It should be battery oriented and good battery backup as we may face issues of power supply in school area.| OBJECTIVE|
  |10.| What level of appearance quality do you expect?| It should be attractive enough to grab children’s attention.| OBJECTIVE|
  |11.| What do you expect us in case of crisis of the device| We expect you to immediately give us your post delivery service at least for an year| OBJECTIVE|
  |12.| Do you have any materials restricted in premises precisely?| Materials which harm our environment should be avoided| OBJECTIVE|
-
+ |13.| do u need any visuals to record and teach students| yes we would love to get students the modern way of teaching| FUNCTION|  
 **Following was the information obtained through basic research and customer interaction** 
 
 
