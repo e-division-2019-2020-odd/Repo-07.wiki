@@ -62,6 +62,12 @@ We should notice here that the servos have a small triangular support on the top
 |6.| the motor driver| it is IC chip used to control motors|
 |7.| the bluetooth slave| it is used as interface to control robot and master device|
  
+## Adding visuals to the dog(device) by the means of nano cameras
+
+The concept of nano cameras in the eyes of device precisely dog in our case is to get the visuals out of the dog and let students see the world through the dog's eye . 
+Nano cameras are generally of 25mm×23mm×28mm.it weighs around 3g so it not an constraint as far as weight of device is concerned . Most of the nano cameras have CSI(type of interface) and indeed if provided with storage device in case if our storage device is phone and we give the command of visuals to be seen on phone by the means of WiFi specifically with TCP connect , commands and GPS with the phone which acts as a server in our case with java in built . all the visuals it records will be saved in the SD card which will be fixed either in device or in android phone if the nano camera is wireless 
+ 
+Or in the other way we can have the cameras which are wireless and can be recorded by mini DV DVR video recorder
 
 ## COST ESTIMATION
 | SI.no| parts| cost|
