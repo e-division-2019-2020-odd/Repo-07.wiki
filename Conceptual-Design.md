@@ -10,7 +10,7 @@ Design a walking bots that shows movement of different animals/insects and shoul
 |2. Material:Sensing device| Material:Presence of obstacles|
 |3. Data:Direction and Information| Data:Interactive audio|
 
-  ### BLACK BOX REPRESENTATION.                                                                                       
+  ### BLACK BOX REPRESENTATION.                                                                                     
 
 ## Task 2.3: List of functions in the system
 1. Walking of the bot.
