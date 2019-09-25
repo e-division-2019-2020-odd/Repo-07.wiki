@@ -27,7 +27,7 @@ Design a walking bots that shows movement of different animals/insects and shoul
 
   |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
   |----|----|----|----|----|
-  |Walking|Leg mechanism|Running(actuators)|Rolling(wheel)|Linkage mechanism|
-  |Sensing|IR sensor|Path detection(proximity sensor)|Laser sensor|Nano cameras|
-  |Manipulation|MSP-250|Open arc|Submerged arc|Mobile manipulator|
-  |Judging the direction|Ultrasonic sensor|IR sensor|Servo motor|Manually turning off|
+  |Walking|DC Motor|Wheels|Tracks|Chains|
+  |Sensing|IR sensor|Touch|UR sensor|Nano cameras|
+  |Forward and Backward Movement|Servo motor|Stepper Motor|Wheels||
+  |Acknowledgement|Light|Beep sound|Voice | Music|
