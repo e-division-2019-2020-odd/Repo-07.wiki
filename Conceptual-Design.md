@@ -19,7 +19,8 @@ Design a walking bots that shows movement of different animals/insects and shoul
 4. Judging of the directions by the bots.
 5. Explaining the requirements through interactive audio.
 
-## Task 2.3.1: FUNCTION TRE
+## Task 2.3.1: FUNCTION TREE
+![](https://github.com/e-division-2019-2020-odd/Repo-07/blob/master/Picture4.png)
 
 ## Task 2.3.2: THE GLASS BOX REPRESENTATION OF THE SYSTEM IN TERMS OF FUNCTIONAL BLOCKS (requirement in the system with respect to user actions)
 
