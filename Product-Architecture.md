@@ -50,11 +50,11 @@ The Best Concept selected is _______
 ## Design Idea 3
 | Objective | Score given | Justification |
 | ---- | ---- | ---- |
-| Age |   | As the robot is not attractive to grab the attention of children |
-| Cost Efficient |  | When compared to others the components used that is speakers are not in the budget and requires additional connection |
-| Safety |   | As there are less motors used so less and of heating and eventually controlling cannot be proper |
-| Use of standard parts |   | As the IR sensor used here is not widely used and cannot be used for the robot as of now |
-| User Friendly |   | As the mechanism chosen is difficult in understanding |
+| Age | -10  | As the robot is not attractive to grab the attention of children |
+| Cost Efficient | +4  | When compared to others the components used that is speakers are not in the budget and requires additional connection |
+| Safety | -3  | As there are less motors used so less and of heating and eventually controlling cannot be proper |
+| Use of standard parts | -4  | As the IR sensor used here is not widely used and cannot be used for the robot as of now |
+| User Friendly | -3  | As the mechanism chosen is difficult in understanding |
 
 
 
