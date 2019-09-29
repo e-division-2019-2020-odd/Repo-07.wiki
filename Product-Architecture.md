@@ -39,7 +39,11 @@ The Best Concept selected is _______
 ## Design Idea 2
  | Objective | Score given | Justification |
  | ---- | ---- | ---- |
-
+ | Age | D | This model is most attractive compared to others and the cameras used is helpful for vision|
+ | cost Efficient | D | Model is in the range of total cost |
+ | Safety | D | Proper number of motors are used, so there is no chance of motor getting damaged hence its safe to use |
+ | Use of standard parts | D | All the parts used are of standard quality and within the prescribed budget |
+ | User friendly | D | As its a dunshee mechanism it consists of 3 links its easy to understand how does it works |    
 
 
 
