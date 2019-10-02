@@ -18,14 +18,14 @@
 
 | OBJECTIVES | WEIGHTAGE | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 | ---- | ---- | ---- | ---- | ---- | ---- | 
-| Age | 5 | +(+5) | Datum | --(-10) | -(-5) |
-| Cost Efficient | 4 | -(-4) | Datum | +(+4) | --(-8) |
-| Safety | 3 | +(+3) | Datum | -(-3) | --(-9) |
-| Use of standard parts | 2 | -(-2) | Datum | --(-4) | +(+2) |
-| User friendly | 3 | --(-9) | Datum | -(-3) | +(+3) |
-| +Score |  | +8 | 0 | +4 | +5 |
-| -Score |  | -14 | 0 | -20 | -22 | 
-| Total Score |  | -6 | 0 | -16 | -17 |
+| Age | 5 | Datum | +(+5) | --(-10) | -(-5) |
+| Cost Efficient | 4 | Datum | -(-4) | +(+4) | --(-8) |
+| Safety | 3 | Datum | +(+3) | -(-3) | --(-9) |
+| Use of standard parts | 2 | Datum | -(-2) | --(-4) | +(+2) |
+| User friendly | 3 | Datum | --(-9) | -(-3) | +(+3) |
+| +Score |  | 0 | +8 | +4 | +5 |
+| -Score |  | 0 | -14 | -20 | -22 | 
+| Total Score |  | 0 | -6 | -16 | -17 |
 
 The Best Concept selected is _______
 
