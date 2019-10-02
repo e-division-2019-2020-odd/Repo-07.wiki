@@ -1,11 +1,11 @@
-## Prioritised Objectives
+## 1.Prioritised Objectives
 1. Age
 2. Cost Efficient
 3. Safety
 4. Use of standard parts
 5. User Friendly
 
-## Assigning weights to the Objectives.
+## 2. Assigning weights to the Objectives.
 | SL.no | Objectives | Weightage |
 |----|----|----|
 | 1. | Age | 5 |
@@ -14,7 +14,7 @@
 | 4. | Use of standard parts | 2 |
 | 5. | User friendly | 3 |
 
-### PUGH Chart 
+### 3. PUGH Chart 
 
 | OBJECTIVES | WEIGHTAGE | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 | ---- | ---- | ---- | ---- | ---- | ---- | 
@@ -74,7 +74,15 @@ The Best Concept selected is # DESIGN 2
 | Cost Efficient | -8 | When compared to others this design has out crossed the budget because of expensive sound sensors |
 | Safety | -9 | As usage of single motor will cause more heating which can cause great explosion which can be dangerous| 
 | Use of standard parts | +2 | As use of sound sensors and battery housing is seen are widely used |
-| User friendly | +3 | As the Klann mechanism used is more complex because of RRR type of linkages | 
+| User friendly | +3 | As the Klann mechanism used is more complex because of RRR type of linkages |
+
+## Selected Design 
+According to the PUGH Chart, Design 2 scores the highest and is the best among 4 designs hence Design 2 is selected.
+
+
+5. CLUSTERING OF SUBSYSTEMS 
+
+ 
 
 
 
