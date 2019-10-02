@@ -98,7 +98,7 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
 |   | INTERACTION | S1 | S3 | S4 |
 |---|---|---|---|---|
-|  | Data |    |    |    |    |
+|  | Data |    |    |    |    
 | S2 | Material |    |    |    |
 |   | Energy |    |    |    |   
 |   | Spatial|    |    |    |
@@ -113,11 +113,12 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
 |  | INTERACTION | S1 | S2 | S3 |
 |---|---|---|---|---|
-|  | Data |    |    |    |    |
-| S4 | Material |    |    |    |
-|  | Energy |    |    |    |    
-|  | Spatial |    |    |    |
+|  | Data | Yes | Yes | Yes |
+| S4 | Material | No | No | No |
+|  | Energy | Yes | Yes | Yes |    
+|  | Spatial | Yes | No | No |
 
+As there is a battery used at the basement there is transfer of power supply to all subsystems and also data is transferred. There is no material exchanged between the subsystems and waling is connected to battery so there is space consumption between S1
  
 
  
