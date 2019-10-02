@@ -22,28 +22,32 @@
 | Cost Efficient | 4 | Datum | -(-4) | +(+4) | --(-8) |
 | Safety | 3 | Datum | +(+3) | -(-3) | --(-9) |
 | Use of standard parts | 2 | Datum | -(-2) | --(-4) | +(+2) |
-| User friendly | 3 | Datum | --(-9) | -(-3) | +(+3) |
-| +Score |  | 0 | +8 | +4 | +5 |
-| -Score |  | 0 | -14 | -20 | -22 | 
-| Total Score |  | 0 | -6 | -16 | -17 |
+| User friendly | 3 | Datum | ++(+9) | -(-3) | +(+3) |
+| +Score |  | 0 | +17 | +4 | +5 |
+| -Score |  | 0 | -6 | -20 | -22 | 
+| Total Score |  | 0 | +11 | -16 | -17 |
 
-The Best Concept selected is _______
+The Best Concept selected is # DESIGN 2
 
 ### Justifications
 ## Design Idea 1
 | Objective | Score given |  Justification  |
 | ---- | ---- | ---- |
-
+| Age | 0 | Datum |
+|Cost Efficient | 0 | Datum |
+| Safety | 0 | Datum |
+| Use of Standard parts | 0 | Datum |
+| User friendly | 0 | Datum |
 
 
 ## Design Idea 2
  | Objective | Score given | Justification |
  | ---- | ---- | ---- |
- | Age | D | This model is most attractive compared to others and the cameras used is helpful for vision|
- | cost Efficient | D | Model is in the range of total cost |
- | Safety | D | Proper number of motors are used, so there is no chance of motor getting damaged hence its safe to use |
- | Use of standard parts | D | All the parts used are of standard quality and within the prescribed budget |
- | User friendly | D | As its a dunshee mechanism it consists of 3 links its easy to understand how does it works |    
+ | Age | +5 | This model is most attractive compared to others and the cameras used is helpful for vision|
+ | Cost Efficient | -4 | Model is in the range of total cost |
+ | Safety | +3 | Proper number of motors are used, so there is no chance of motor getting damaged hence its safe to use |
+ | Use of standard parts | -2 | All the parts used are of standard quality and within the prescribed budget |
+ | User friendly | +9 | As its a dunshee mechanism it consists of 3 links its easy to understand how does it works |    
 
 
 
