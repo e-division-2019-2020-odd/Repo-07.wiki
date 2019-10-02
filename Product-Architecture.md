@@ -75,6 +75,7 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
 
 ## 5. CLUSTERING OF SUBSYSTEMS
+![](https://github.com/e-division-2019-2020-odd/Repo-07/blob/master/clustering.png)
 
  
 ## 6. IDENTIFIED LIST OF SUBSYSTEMS 
