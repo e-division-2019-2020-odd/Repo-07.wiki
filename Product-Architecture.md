@@ -113,7 +113,7 @@ No exchange of energy is exchanged between subsystem 2. Data is exchanged as s1 
 |  | Energy | No   | No   | Yes   |
 |  | Spatial | Yes   | Yes   | No   |
 
-As the sensing is controlled by Arduino Board So there is data transferred to S1 and S2. There is no material exchanged
+As the sensing is controlled by Arduino Board So there is data transferred to S1 and S2. There is no material exchanged between the subsystem. There is energy transferred between the s3 and s4. As the walking is connected to sensing. Hence space consumption can be seen 
 
 |  | INTERACTION | S1 | S2 | S3 |
 |---|---|---|---|---|
