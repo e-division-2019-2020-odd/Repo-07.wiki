@@ -61,12 +61,6 @@ The Best Concept selected is # DESIGN 2
 | User Friendly | -3  | As the mechanism chosen is difficult in understanding |
 
 
-
-
-
-
-
-
 ## Design Idea 4 
 | Objective | Score given | Justification |
 | ---- | ---- | ---- |
@@ -80,7 +74,44 @@ The Best Concept selected is # DESIGN 2
 According to the PUGH Chart, Design 2 scores the highest and is the best among 4 designs hence Design 2 is selected.
 
 
-5. CLUSTERING OF SUBSYSTEMS 
+## 5. CLUSTERING OF SUBSYSTEMS
+
+ 
+## 6. IDENTIFIED LIST OF SUBSYSTEMS 
+1. User Inputs 
+2. Vision Control
+3. Sensing Mechanism
+4. Power
+
+## 7.FUNCTION TREE VS COMPONENT HIERARCHY
+
+
+## 8.SUBSYSTEM INTERACTION DETAILS TABLE:
+
+| | INTERACTION | S2 | S3 | S4 |
+|----|----|----|----|----|
+|S1| 
+
+
+|   | INTERACTION | S1 | S3 | S4 |
+|---|---|---|---|---|
+|S2|
+
+
+|  | INTERACTION | S1 | S2 | S4 |
+|---|---|---|---|---|
+|S3|
+
+
+|  | INTERACTION | S1 | S2 | S4 |
+|---|---|---|---|---|
+|S3|
+
+
+
+|  | INTERACTION | S1 | S2 | S3 |
+|---|---|---|---|---|
+|S4|  
 
  
 
