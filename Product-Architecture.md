@@ -90,28 +90,35 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
 | | INTERACTION | S2 | S3 | S4 |
 |----|----|----|----|----|
-|S1| 
+|  | Data |    |    |    |
+| S1 | Material|    |    |    | 
+|  | Energy |    |    |    |
+|  | Spatial |    |    |    | 
 
 
 |   | INTERACTION | S1 | S3 | S4 |
 |---|---|---|---|---|
-|S2|
-
-
-|  | INTERACTION | S1 | S2 | S4 |
-|---|---|---|---|---|
-|S3|
-
+|  | Data |    |    |    |    |
+| S2 | Material |    |    |    |
+|   | Energy |    |    |    |   
+|   | Spatial|    |    |    |
 
 |  | INTERACTION | S1 | S2 | S4 |
 |---|---|---|---|---|
-|S3|
-
+|   | Data |    |    |    |
+| S3 | Material |    |    |    |
+|  | Energy |    |    |    |
+|  | Spatial |    |    |    |
 
 
 |  | INTERACTION | S1 | S2 | S3 |
 |---|---|---|---|---|
-|S4|  
+|  | Data |    |    |    |    |
+| S4 | Material |    |    |    |
+|  | Energy |    |    |    |    
+|  | Spatial |    |    |    |
+
+ 
 
  
 
