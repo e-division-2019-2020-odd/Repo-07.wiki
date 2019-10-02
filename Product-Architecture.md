@@ -98,10 +98,13 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
 |   | INTERACTION | S1 | S3 | S4 |
 |---|---|---|---|---|
-|  | Data |    |    |    |    
-| S2 | Material |    |    |    |
-|   | Energy |    |    |    |   
-|   | Spatial|    |    |    |
+|  | Data | Yes | Yes  | No |    
+| S2 | Material | Yes | No  | No |
+|   | Energy | No | No | No |   
+|   | Spatial| Yes | Yes | Yes |
+
+No exchange of energy is exchanged between subsystem 2. Data is exchanged as s1 and s2 are controlled through the microprocessor. As the parts are connected while movement so there is space consumption.
+
 
 |  | INTERACTION | S1 | S2 | S4 |
 |---|---|---|---|---|
