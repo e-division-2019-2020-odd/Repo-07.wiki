@@ -19,9 +19,9 @@
 | OBJECTIVES | WEIGHTAGE | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | DESIGN IDEA 4 |
 | ---- | ---- | ---- | ---- | ---- | ---- | 
 | Age | 5 | Datum | +(+5) | --(-10) | -(-5) |
-| Cost Efficient | 4 | Datum | -(-4) | +(+4) | --(-8) |
+| Cost Efficient | 4 | Datum | -(-4) | --(-4) | --(-8) |
 | Safety | 3 | Datum | +(+3) | -(-3) | --(-9) |
-| Use of standard parts | 2 | Datum | -(-2) | --(-4) | +(+2) |
+| Use of standard parts | 2 | Datum | -(-2) | +(+4) | +(+2) |
 | User friendly | 3 | Datum | ++(+9) | -(-3) | +(+3) |
 | +Score |  | 0 | +17 | +4 | +5 |
 | -Score |  | 0 | -6 | -20 | -22 | 
