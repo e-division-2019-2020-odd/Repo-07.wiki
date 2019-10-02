@@ -85,6 +85,7 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 4. Power
 
 ## 7.FUNCTION TREE VS COMPONENT HIERARCHY
+![](https://github.com/e-division-2019-2020-odd/Repo-07/blob/master/Pics.png)
 
 
 ## 8.SUBSYSTEM INTERACTION DETAILS TABLE:
