@@ -108,11 +108,12 @@ No exchange of energy is exchanged between subsystem 2. Data is exchanged as s1 
 
 |  | INTERACTION | S1 | S2 | S4 |
 |---|---|---|---|---|
-|   | Data |    |    |    |
-| S3 | Material |    |    |    |
-|  | Energy |    |    |    |
-|  | Spatial |    |    |    |
+|   | Data |  Yes  | Yes   |  No  |
+| S3 | Material |  No  | No   | No   |
+|  | Energy | No   | No   | Yes   |
+|  | Spatial | Yes   | Yes   | No   |
 
+As the sensing is controlled by Arduino Board So there is data transferred to S1 and S2. There is no material exchanged
 
 |  | INTERACTION | S1 | S2 | S3 |
 |---|---|---|---|---|
