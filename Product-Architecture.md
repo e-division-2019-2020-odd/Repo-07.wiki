@@ -92,10 +92,10 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
 | | INTERACTION | S2 | S3 | S4 |
 |----|----|----|----|----|
-|  | Data |    |    |    |
-| S1 | Material|    |    |    | 
-|  | Energy |    |    |    |
-|  | Spatial |    |    |    | 
+|  | Data |yes   |yes    |no    |
+| S1 | Material|yes    |no   |no    | 
+|  | Energy |no   |no    |no    |
+|  | Spatial |yes   |yes    |yes    | 
 
 
 |   | INTERACTION | S1 | S3 | S4 |
