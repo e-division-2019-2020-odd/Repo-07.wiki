@@ -79,7 +79,7 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
  
 ## 6. IDENTIFIED LIST OF SUBSYSTEMS 
-1. User Inputs 
+1. Walking
 2. Vision Control
 3. Sensing Mechanism
 4. Power
@@ -90,37 +90,37 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 
 ## 8.SUBSYSTEM INTERACTION DETAILS TABLE:
 
-| | INTERACTION | S2 | S3 | S4 |
+| | INTERACTION | Vision | Sensing | Power |
 |----|----|----|----|----|
 |  | Data |yes   |yes    |no    |
-| S1 | Material|yes    |no   |no    | 
+| Walking | Material|yes    |no   |no    | 
 |  | Energy |no   |no    |no    |
 |  | Spatial |yes   |yes    |yes    | 
 
 as the walking & vision is controlled so data is exchanged between s2 & s3. materials are exchanged with s2. there is no energy transferred from s1 . there is space consumption between eye and body parts during movement
-|   | INTERACTION | S1 | S3 | S4 |
+|   | INTERACTION | Walking | Sensing | Power |
 |---|---|---|---|---|
 |  | Data | Yes | Yes  | No |    
-| S2 | Material | Yes | No  | No |
+| Vision | Material | Yes | No  | No |
 |   | Energy | No | No | No |   
 |   | Spatial| Yes | Yes | Yes |
 
 No exchange of energy is exchanged between subsystem 2. Data is exchanged as s1 and s2 are controlled through the microprocessor. As the parts are connected while movement so there is space consumption.
 
 
-|  | INTERACTION | S1 | S2 | S4 |
+|  | INTERACTION | Walking | Vision | Power |
 |---|---|---|---|---|
 |   | Data |  Yes  | Yes   |  No  |
-| S3 | Material |  No  | No   | No   |
+| Sensing | Material |  No  | No   | No   |
 |  | Energy | No   | No   | Yes   |
 |  | Spatial | Yes   | Yes   | No   |
 
 As the sensing is controlled by Arduino Board, So there is data transferred to S1 and S2. There is no material exchanged between the subsystem. There is energy transferred between the S3 and S4. As the walking is connected to sensing. Hence space consumption can be seen.
 
-|  | INTERACTION | S1 | S2 | S3 |
+|  | INTERACTION | Walking | Vision | Sensing |
 |---|---|---|---|---|
 |  | Data | Yes | Yes | Yes |
-| S4 | Material | No | No | No |
+| Power | Material | No | No | No |
 |  | Energy | Yes | Yes | Yes |    
 |  | Spatial | Yes | No | No |
 
