@@ -98,6 +98,7 @@ According to the PUGH Chart, Design 2 scores the highest and is the best among 4
 |  | Spatial |yes   |yes    |yes    | 
 
 as the walking & vision is controlled so data is exchanged between s2 & s3. materials are exchanged with s2. there is no energy transferred from s1 . there is space consumption between eye and body parts during movement
+
 |   | INTERACTION | Walking | Sensing | Power |
 |---|---|---|---|---|
 |  | Data | Yes | Yes  | No |    
