@@ -56,3 +56,5 @@ Electronic Exposure: 1 to 510 row.
 Pixel Coverage: 3.6μm x 3.6μm.
 Duck Current: 12 mV/s at 60℃.
 PCB Size (L x W): Approx. 1.4 x 1.4 inch / 3.5 x 3.5 cm.
+
+### CIRCUIT DIAGRAM
