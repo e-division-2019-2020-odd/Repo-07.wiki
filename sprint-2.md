@@ -58,4 +58,4 @@ Duck Current: 12 mV/s at 60℃.
 PCB Size (L x W): Approx. 1.4 x 1.4 inch / 3.5 x 3.5 cm.
 
 ### CIRCUIT DIAGRAM
-[]https://raw.githubusercontent.com/e-division-2019-2020-odd/Repo-07/master/fe4v64ciukf37jh_medium_opjaounval_F6rlAbqeue.jpg
+![](https://raw.githubusercontent.com/e-division-2019-2020-odd/Repo-07/master/fe4v64ciukf37jh_medium_opjaounval_F6rlAbqeue.jpg)
